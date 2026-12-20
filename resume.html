@@ -2,144 +2,253 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <title>Sandhya Chelluri — Resume</title>
+  <title>Sandhya Chelluri — AI Software Engineer Resume</title>
   <style>
-    @page { size: A4; margin: 8mm 11mm; }
+    @page { size: A4; margin: 7mm 10mm; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: Calibri, "Segoe UI", Arial, sans-serif;
-      color: #1a1a1a;
-      font-size: 10pt;
-      line-height: 1.2;
-      max-width: 780px;
+      font-family: "Segoe UI", Calibri, Arial, Helvetica, sans-serif;
+      color: #111827;
+      font-size: 9pt;
+      line-height: 1.22;
+      max-width: 790px;
       margin: 0 auto;
-      padding: 14px 18px;
+      padding: 10px 14px;
+      background: #ffffff;
     }
-    h1 { font-size: 16.5pt; letter-spacing: 0.04em; font-weight: 700; }
-    .contact { font-size: 9.4pt; margin-top: 2px; color: #222; }
-    .contact a { color: #1a1a1a; text-decoration: none; }
+    .header {
+      text-align: center;
+      border-bottom: 1.6px solid #1e3a8a;
+      padding-bottom: 5px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 16.5pt;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: #0f172a;
+    }
+    .subtitle {
+      font-size: 9.6pt;
+      font-weight: 600;
+      color: #1e3a8a;
+      margin-top: 1px;
+    }
+    .contact {
+      font-size: 8.8pt;
+      color: #374151;
+      margin-top: 3px;
+    }
+    .contact a, .proj-link {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+    .contact a:hover, .proj-link:hover {
+      text-decoration: underline;
+    }
     h2 {
-      font-size: 11pt;
-      letter-spacing: 0.06em;
-      border-bottom: 1.5px solid #1a1a1a;
-      margin: 6px 0 3px;
+      font-size: 9.6pt;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: #1e3a8a;
+      border-bottom: 1px solid #cbd5e1;
+      margin: 5px 0 3px;
       padding-bottom: 1px;
     }
-    .role { display: flex; justify-content: space-between; gap: 12px; margin-top: 4px; }
-    .role strong { font-size: 10.6pt; }
-    .muted { color: #333; }
-    ul { padding-left: 16px; margin: 2px 0 2px; }
-    li { margin-bottom: 1.5px; }
-    p { margin-bottom: 2px; }
-    .skills p { margin-bottom: 1px; }
+    .summary {
+      font-size: 9.3pt;
+      color: #1f2937;
+    }
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9.1pt;
+    }
+    .skills-table td {
+      padding: 1.2px 0;
+      vertical-align: top;
+    }
+    .skills-table td.cat {
+      width: 148px;
+      font-weight: 700;
+      color: #0f172a;
+      white-space: nowrap;
+      padding-right: 8px;
+    }
+    .row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-top: 4px;
+    }
+    .row-head .title {
+      font-weight: 700;
+      font-size: 9.6pt;
+      color: #0f172a;
+    }
+    .row-head .meta {
+      font-size: 8.9pt;
+      font-weight: 600;
+      color: #374151;
+      white-space: nowrap;
+    }
+    .company-bar {
+      display: flex;
+      justify-content: space-between;
+      font-size: 9.3pt;
+      font-weight: 700;
+      color: #1e3a8a;
+      margin-top: 2px;
+    }
+    ul {
+      padding-left: 15px;
+      margin: 1.5px 0 2px;
+    }
+    li {
+      margin-bottom: 1.5px;
+      color: #1f2937;
+    }
+    .edu-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 2px;
+      font-size: 9.2pt;
+    }
+    .cert-line {
+      margin-top: 2px;
+      font-size: 9.1pt;
+      color: #1f2937;
+    }
     @media print {
       body { padding: 0; }
-      a { color: #1a1a1a; }
+      a { color: #1d4ed8; text-decoration: none; }
     }
   </style>
 </head>
 <body>
-  <h1>SANDHYA CHELLURI</h1>
-  <div class="contact">
-    Pune, India · +91 8688534429 · chellurisandhyarani20@gmail.com<br />
-    LinkedIn: linkedin.com/in/sandhyachelluri · GitHub: github.com/Ch-sandhya07<br />
-    Target role: AI Software Engineer
+  <div class="header">
+    <h1>SANDHYA CHELLURI</h1>
+    <div class="subtitle">AI Software Engineer | Java 17 &amp; Spring Boot Backend | MCP, Spring AI &amp; RAG</div>
+    <div class="contact">
+      Pune, India &nbsp;|&nbsp; +91-8688534429 &nbsp;|&nbsp;
+      <a href="mailto:chellurisandhyarani20@gmail.com">chellurisandhyarani20@gmail.com</a><br />
+      <a href="https://ch-sandhya07.github.io/">Portfolio: ch-sandhya07.github.io</a> &nbsp;|&nbsp;
+      <a href="https://www.linkedin.com/in/sandhyachelluri">linkedin.com/in/sandhyachelluri</a> &nbsp;|&nbsp;
+      <a href="https://github.com/Ch-sandhya07">github.com/Ch-sandhya07</a>
+    </div>
   </div>
 
-  <h2>PROFESSIONAL SUMMARY</h2>
-  <p>
-    AI Software Engineer with 3 years at Amdocs on AT&amp;T telecom platforms. Production work in Java, Spring Boot,
-    Kafka, Oracle, Docker, Kubernetes and Jenkins, plus MCP automations and Spring AI / RAG prototypes with human
-    approval. Covers SIM lifecycle (NSM), wireline provisioning (SWC), incident analysis and release validation.
+  <h2>Professional Summary</h2>
+  <p class="summary">
+    AI Software Engineer with 3+ years of enterprise experience at Amdocs building high-volume Java 17 / Spring Boot
+    microservices, Apache Kafka event pipelines, and Oracle-backed telecom platforms for AT&amp;T. Hands-on builder of
+    Model Context Protocol (MCP) developer automations, Spring AI &amp; RAG prototypes, and full-stack TypeScript APIs with
+    scoped permissions and human-in-the-loop guardrails. Proven ownership across Spring Security, Docker, Kubernetes,
+    Jenkins CI/CD, Veracode remediation, root cause analysis (RCA), and release validation.
   </p>
 
-  <h2>PROFESSIONAL EXPERIENCE</h2>
-  <div class="role">
-    <div><strong>Amdocs</strong> <span class="muted">· Pune, India</span></div>
-    <div>Sep 2023 – Present</div>
+  <h2>Technical Skills</h2>
+  <table class="skills-table">
+    <tr>
+      <td class="cat">AI &amp; Agentic Engineering</td>
+      <td>Generative AI, LLM Application Integration, Model Context Protocol (MCP), Spring AI, RAG, Document Grounding, Embeddings, Vector Retrieval, Prompt Engineering, Tool Calling, Human-in-the-Loop Guardrails, Agentic SDLC</td>
+    </tr>
+    <tr>
+      <td class="cat">AI Developer Tools</td>
+      <td>Cursor, GitHub Copilot, VS Code Copilot, ChatGPT</td>
+    </tr>
+    <tr>
+      <td class="cat">Languages &amp; Backend</td>
+      <td>Java 8/11/17, TypeScript, Node.js, SQL, Spring Boot, Spring MVC, Spring Security, Fastify, REST APIs, Microservices, Hibernate, JPA, JDBC, Transaction Management</td>
+    </tr>
+    <tr>
+      <td class="cat">Data &amp; Messaging</td>
+      <td>Apache Kafka, Confluent Platform, Event-Driven Architecture, Oracle DB &amp; Queues, PostgreSQL, XML/JSON Integration, SQL Query Optimization</td>
+    </tr>
+    <tr>
+      <td class="cat">Cloud, DevOps &amp; Quality</td>
+      <td>Microsoft Azure (AZ-900), Docker, Kubernetes, Jenkins, CI/CD, Maven, Git, Linux, JUnit, Mockito, Postman, Veracode SCA, Secure Coding, RCA, Agile/Scrum</td>
+    </tr>
+  </table>
+
+  <h2>Professional Experience</h2>
+  <div class="company-bar">
+    <span>AMDOCS — Pune, India (AT&amp;T Telecom Account)</span>
+    <span>Sep 2023 – Present</span>
   </div>
 
-  <div class="role">
-    <div><strong>AI Software Engineer</strong></div>
-    <div>Aug 2026 – Present</div>
+  <div class="row-head">
+    <span class="title">AI Software Engineer</span>
+    <span class="meta">Aug 2026 – Present</span>
   </div>
   <ul>
-    <li>Develop Java 17 and Spring Boot modules for AT&amp;T NSM and SWC, covering SIM lifecycle, provisioning and high-volume transactions.</li>
-    <li>Build MCP automations for story operations, security workflow support, Git assistance and reporting, with approval before external actions.</li>
-    <li>Build internal Spring AI and RAG prototypes: document grounding, embeddings and vector-backed retrieval.</li>
-    <li>Own Spring Security, Docker and Kubernetes deployment work, plus Jenkins delivery, Veracode remediation, RCA and release validation.</li>
+    <li><strong>Enterprise Java &amp; Microservices:</strong> Develop and enhance Java 17 / Spring Boot services across AT&amp;T NSM and SWC platforms supporting SIM lifecycle, wireline provisioning, and high-volume transactions.</li>
+    <li><strong>MCP &amp; Agentic SDLC:</strong> Build internal MCP automations for iTrack story ops, security workflow support, Git conflict checks, and reporting with scoped permissions and human approval guardrails; contribute to Amdocs agentic SDLC adoption and Torch Modernization.</li>
+    <li><strong>Security &amp; Delivery:</strong> Own Spring Security hardening, Docker/Kubernetes deployments, Jenkins CI/CD delivery, Veracode SCA remediation, production RCA, and release validation.</li>
   </ul>
 
-  <div class="role">
-    <div><strong>Software Developer</strong></div>
-    <div>Jul 2025 – Jul 2026</div>
+  <div class="row-head">
+    <span class="title">Software Developer</span>
+    <span class="meta">Jul 2025 – Jul 2026</span>
   </div>
   <ul>
-    <li>Delivered backend changes across SIM Order, ISBUS Kafka enrichment, BillSysSWC XML gateway, BulkSWC and SWC Online using Java, Spring Boot, Oracle and Kafka.</li>
-    <li>Implemented XML ingestion, Oracle queue processing, event pipelines and REST integrations for provisioning and billing.</li>
-    <li>Supported routing and replay, cross-system Kafka synchronization, SQL optimization, production defects and release verification.</li>
+    <li><strong>Event-Driven &amp; Gateway Systems:</strong> Delivered backend features across SIM Order, ISBUS Kafka enrichment, BillSysSWC XML gateway, BulkSWC, and SWC Online using Java, Spring Boot, Oracle, and Kafka.</li>
+    <li><strong>Performance &amp; Modernization:</strong> Built XML ingestion, Oracle queue routing/replay, cross-system Kafka synchronization, and SQL query optimizations for provisioning and billing workflows.</li>
   </ul>
 
-  <div class="role">
-    <div><strong>Associate Software Engineer</strong></div>
-    <div>Sep 2023 – Jun 2025</div>
+  <div class="row-head">
+    <span class="title">Associate Software Engineer</span>
+    <span class="meta">Sep 2023 – Jun 2025</span>
   </div>
   <ul>
-    <li>Built Java components for SIM ordering, bootstrap batch loaders and SWC provisioning using Spring Boot, Hibernate/JPA, Oracle and XML/Kafka.</li>
-    <li>Built REST services and Kafka consume-enrich-publish flows with Oracle validation, failed-message retry and alerting for pSIM and eSIM processing.</li>
-    <li>Supported Jenkins deployments, Veracode fixes, log analysis, incident triage and RCA.</li>
+    <li><strong>Core Telecom Modules:</strong> Engineered SIM ordering, bootstrap batch loaders, and SWC provisioning services with Spring Boot, Hibernate/JPA, Oracle, XML, and Kafka consume-enrich-publish flows with retry/alerting for pSIM/eSIM.</li>
+    <li><strong>Operations:</strong> Supported Jenkins deployments, Veracode fixes, log analysis, incident triage, and RCA.</li>
   </ul>
 
-  <h2>ENTERPRISE PROJECTS (AMDOCS)</h2>
-  <div class="role">
-    <div><strong>MCP and GenAI Automation Toolkit</strong></div>
-    <div>Amdocs · AT&amp;T</div>
+  <h2>Enterprise Projects (Amdocs · AT&amp;T)</h2>
+  <div class="row-head">
+    <span class="title">Enterprise MCP &amp; GenAI Automation Toolkit</span>
+    <span class="meta">MCP · Workflow Automation · Guardrails</span>
   </div>
   <ul>
-    <li>MCP integrations for iTrack, DaaV workbook automation, Git conflict checks, security workflow support and reporting, with scoped permissions and human approval.</li>
+    <li>Built MCP integrations for iTrack operations, DaaV workbook automation, Git conflict checks, security workflow support, and engineering reporting with scoped tool permissions, input validation, and human approval before external actions.</li>
   </ul>
-  <div class="role">
-    <div><strong>NSM — National SIM Manager</strong></div>
-    <div>Amdocs · AT&amp;T</div>
+  <div class="row-head">
+    <span class="title">NSM — National SIM Manager &amp; SWC — Switch Control Provisioning</span>
+    <span class="meta">Java 17 · Spring Boot · Kafka · Oracle · XML</span>
   </div>
   <ul>
-    <li>SIM order capture, vendor profile loading, bootstrap processing, Kafka enrichment, serial validation and reuse rules for pSIM and eSIM.</li>
-  </ul>
-  <div class="role">
-    <div><strong>SWC — Switch Control</strong></div>
-    <div>Amdocs · AT&amp;T</div>
-  </div>
-  <ul>
-    <li>XML wireline provisioning, billing-gateway ingestion, bulk queue orchestration, operator actions, transaction history and migration sync.</li>
+    <li>Delivered SIM order capture, vendor profile loading, bootstrap processing, Kafka enrichment, and reuse rules (NSM) alongside XML wireline provisioning, billing-gateway ingestion, bulk queue orchestration, and migration sync (SWC).</li>
   </ul>
 
-  <h2>PERSONAL PROJECTS</h2>
-  <div class="role">
-    <div><strong>MyShopzy — Delivery Platform</strong></div>
-    <div>Personal · Pre-launch</div>
+  <h2>Personal Projects</h2>
+  <div class="row-head">
+    <span class="title">MyShopzy — Full-Stack Delivery Platform &nbsp;(<a class="proj-link" href="https://github.com/Ch-sandhya07/myshopzy">github.com/Ch-sandhya07/myshopzy</a>)</span>
+    <span class="meta">TypeScript · Fastify · PostgreSQL · Expo · React</span>
   </div>
   <ul>
-    <li>TypeScript/Fastify API and PostgreSQL for food, grocery, meat and parcel orders, with customer, vendor, rider and admin apps. Idempotent orders, atomic stock updates, nearest-rider dispatch, hashed OTP sign-in, Razorpay test payments and encrypted backups.</li>
+    <li>Built a multi-app food, grocery, meat, and parcel delivery platform (customer, vendor, rider Expo apps + React admin console) on a TypeScript/Fastify API and PostgreSQL with idempotent orders, atomic stock updates, nearest-rider dispatch, hashed OTP sign-in, Razorpay test payments/refunds, encrypted backups, and category P&amp;L reporting (pre-launch).</li>
   </ul>
-  <div class="role">
-    <div><strong>Spring AI and RAG Prototypes</strong></div>
-    <div>Personal</div>
+  <div class="row-head">
+    <span class="title">Spring AI &amp; RAG Prototypes</span>
+    <span class="meta">Java 17 · Spring AI · RAG · Embeddings · Vector DB</span>
   </div>
   <ul>
-    <li>Spring AI workflows for document retrieval, embeddings and vector-backed grounding so answers stay reviewable.</li>
+    <li>Built retrieval-augmented generation workflows using Spring AI, document chunking, embeddings, and vector-backed grounding for accurate, reviewable technical knowledge retrieval.</li>
   </ul>
 
-  <h2>TECHNICAL SKILLS</h2>
-  <div class="skills">
-    <p><strong>AI-native engineering:</strong> LLM integration, RAG, embeddings, vector retrieval, prompt engineering, tool calling, MCP, Spring AI, human-in-the-loop guardrails</p>
-    <p><strong>AI-native tools:</strong> Cursor, GitHub Copilot · Ongoing: GH-300 (GitHub Copilot), AI-103</p>
-    <p><strong>Backend:</strong> Java 8/11/17, Spring Boot, Spring Security, REST, microservices, Hibernate, JPA, TypeScript, Node.js, Fastify</p>
-    <p><strong>Data and messaging:</strong> Apache Kafka, Confluent, Oracle, PostgreSQL, XML/JSON, queue processing, query optimization</p>
-    <p><strong>Delivery:</strong> Docker, Kubernetes, Jenkins, Maven, Git, Linux, CI/CD, JUnit, Mockito, Postman, Veracode, Agile</p>
+  <h2>Education, Certifications &amp; Continuous Learning</h2>
+  <div class="edu-line">
+    <span><strong>Master of Computer Applications (MCA)</strong> — Jawaharlal Nehru Technological University, Hyderabad &nbsp;|&nbsp; <strong>CGPA: 9.02/10</strong></span>
+    <span>2021 – 2023</span>
   </div>
-
-  <h2>EDUCATION AND CERTIFICATION</h2>
-  <p><strong>Master of Computer Applications (MCA)</strong>, Jawaharlal Nehru Technological University, Hyderabad · 2021–2023 · CGPA 9.02/10</p>
-  <p>Microsoft Certified: Azure Fundamentals (AZ-900) · Ongoing: GH-300 (GitHub Copilot), AI-103, Striver LLD · English, Telugu, Hindi</p>
+  <div class="cert-line">
+    <strong>Certifications:</strong> Microsoft Certified: Azure Fundamentals (AZ-900) &nbsp;|&nbsp;
+    <strong>Ongoing Learning:</strong> GH-300 (GitHub Copilot), AI-103, Striver Low Level Design (LLD) &nbsp;|&nbsp;
+    <strong>Languages:</strong> English, Telugu, Hindi
+  </div>
 </body>
 </html>
