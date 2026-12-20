@@ -4,16 +4,16 @@
   <meta charset="UTF-8" />
   <title>Sandhya Chelluri — Resume</title>
   <style>
-    @page { size: A4; margin: 12mm 13mm; }
+    @page { size: A4; margin: 8mm 11mm; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: Calibri, "Segoe UI", Arial, sans-serif;
       color: #1a1a1a;
-      font-size: 10.4pt;
-      line-height: 1.32;
+      font-size: 10pt;
+      line-height: 1.2;
       max-width: 780px;
       margin: 0 auto;
-      padding: 18px 22px;
+      padding: 14px 18px;
     }
     h1 { font-size: 16.5pt; letter-spacing: 0.04em; font-weight: 700; }
     .contact { font-size: 9.4pt; margin-top: 2px; color: #222; }
@@ -22,10 +22,10 @@
       font-size: 11pt;
       letter-spacing: 0.06em;
       border-bottom: 1.5px solid #1a1a1a;
-      margin: 9px 0 4px;
+      margin: 6px 0 3px;
       padding-bottom: 1px;
     }
-    .role { display: flex; justify-content: space-between; gap: 12px; margin-top: 6px; }
+    .role { display: flex; justify-content: space-between; gap: 12px; margin-top: 4px; }
     .role strong { font-size: 10.6pt; }
     .muted { color: #333; }
     ul { padding-left: 16px; margin: 2px 0 2px; }
@@ -42,16 +42,15 @@
   <h1>SANDHYA CHELLURI</h1>
   <div class="contact">
     Pune, India · +91 8688534429 · chellurisandhyarani20@gmail.com<br />
-    LinkedIn: linkedin.com/in/sandhyachelluri · GitHub: github.com/Ch-sandhya07
+    LinkedIn: linkedin.com/in/sandhyachelluri · GitHub: github.com/Ch-sandhya07<br />
+    Target role: AI Software Engineer
   </div>
 
   <h2>PROFESSIONAL SUMMARY</h2>
   <p>
-    AI Software Engineer with 3 years at Amdocs delivering Java backend systems for AT&amp;T telecom platforms.
-    Production work across Java, Spring Boot, REST APIs, Kafka, Oracle, microservices, Spring Security, Docker,
-    Kubernetes and Jenkins. Builds internal MCP automations and Spring AI / RAG prototypes with human approval
-    before any external action. Works on SIM lifecycle (NSM) and wireline provisioning (SWC), including incident
-    analysis and release validation.
+    AI Software Engineer with 3 years at Amdocs on AT&amp;T telecom platforms. Production work in Java, Spring Boot,
+    Kafka, Oracle, Docker, Kubernetes and Jenkins, plus MCP automations and Spring AI / RAG prototypes with human
+    approval. Covers SIM lifecycle (NSM), wireline provisioning (SWC), incident analysis and release validation.
   </p>
 
   <h2>PROFESSIONAL EXPERIENCE</h2>
@@ -92,24 +91,53 @@
   </ul>
 
   <h2>SELECTED PROJECTS</h2>
+  <div class="role">
+    <div><strong>MyShopzy — Delivery Platform</strong></div>
+    <div>Personal</div>
+  </div>
   <ul>
-    <li><strong>MCP and GenAI automation toolkit.</strong> MCP integrations for iTrack, DaaV workbook automation, Git conflict checks, security workflow support and engineering reporting. Scoped tool permissions, input validation and human approval before external actions.</li>
-    <li><strong>Spring AI and RAG prototypes.</strong> Internal workflows using Spring AI, document retrieval, embeddings and vector-backed grounding so answers stay reviewable.</li>
-    <li><strong>NSM (National SIM Manager).</strong> SIM order capture, vendor profile loading, bootstrap processing, Kafka enrichment, serial validation and reuse rules for pSIM and eSIM.</li>
-    <li><strong>SWC (Switch Control).</strong> XML wireline provisioning, billing-gateway ingestion, bulk queue orchestration, operator actions, transaction history and migration synchronization.</li>
+    <li>TypeScript/Fastify API and PostgreSQL for food, grocery, meat and parcel orders, with customer, vendor, rider and admin apps. Idempotent orders, atomic stock updates, nearest-rider dispatch, hashed OTP sign-in, Razorpay test payments and encrypted backups. Pre-launch.</li>
+  </ul>
+  <div class="role">
+    <div><strong>MCP and GenAI Automation Toolkit</strong></div>
+    <div>Amdocs</div>
+  </div>
+  <ul>
+    <li>MCP integrations for iTrack, DaaV workbook automation, Git conflict checks, security workflow support and reporting, with scoped permissions and human approval.</li>
+  </ul>
+  <div class="role">
+    <div><strong>Spring AI and RAG Prototypes</strong></div>
+    <div>Amdocs</div>
+  </div>
+  <ul>
+    <li>Spring AI workflows for document retrieval, embeddings and vector-backed grounding so answers stay reviewable.</li>
+  </ul>
+  <div class="role">
+    <div><strong>NSM — National SIM Manager</strong></div>
+    <div>Amdocs</div>
+  </div>
+  <ul>
+    <li>SIM order capture, vendor profile loading, bootstrap processing, Kafka enrichment, serial validation and reuse rules for pSIM and eSIM.</li>
+  </ul>
+  <div class="role">
+    <div><strong>SWC — Switch Control</strong></div>
+    <div>Amdocs</div>
+  </div>
+  <ul>
+    <li>XML wireline provisioning, billing-gateway ingestion, bulk queue orchestration, operator actions, transaction history and migration sync.</li>
   </ul>
 
   <h2>TECHNICAL SKILLS</h2>
   <div class="skills">
-    <p><strong>AI:</strong> Generative AI, LLM integration, MCP, Spring AI, RAG, embeddings, vector retrieval, prompt engineering, tool calling, human-in-the-loop guardrails, Cursor, GitHub Copilot</p>
-    <p><strong>Backend:</strong> Java 8/11/17, Spring Boot, Spring MVC, Spring Security, REST, microservices, Hibernate, JPA, JDBC</p>
-    <p><strong>Data and messaging:</strong> Apache Kafka, Confluent, Oracle, XML/JSON, queue processing, query optimization</p>
+    <p><strong>AI-native engineering:</strong> LLM integration, RAG, embeddings, vector retrieval, prompt engineering, tool calling, MCP, Spring AI, human-in-the-loop guardrails</p>
+    <p><strong>AI-native tools:</strong> Cursor, GitHub Copilot · Ongoing: GH-300 (GitHub Copilot), AI-103</p>
+    <p><strong>Backend:</strong> Java 8/11/17, Spring Boot, Spring Security, REST, microservices, Hibernate, JPA, TypeScript, Node.js, Fastify</p>
+    <p><strong>Data and messaging:</strong> Apache Kafka, Confluent, Oracle, PostgreSQL, XML/JSON, queue processing, query optimization</p>
     <p><strong>Delivery:</strong> Docker, Kubernetes, Jenkins, Maven, Git, Linux, CI/CD, JUnit, Mockito, Postman, Veracode, Agile</p>
   </div>
 
   <h2>EDUCATION AND CERTIFICATION</h2>
   <p><strong>Master of Computer Applications (MCA)</strong>, Jawaharlal Nehru Technological University, Hyderabad · 2021–2023 · CGPA 9.02/10</p>
-  <p>Microsoft Certified: Azure Fundamentals (AZ-900) · Continuous Learning: Striver Low Level Design, GH-300, AI-103 — ongoing</p>
-  <p>Languages: English, Telugu, Hindi</p>
+  <p>Microsoft Certified: Azure Fundamentals (AZ-900) · Ongoing: GH-300 (GitHub Copilot), AI-103, Striver LLD · English, Telugu, Hindi</p>
 </body>
 </html>
