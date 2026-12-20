@@ -246,19 +246,24 @@
     <section id="projects">
       <div class="container reveal">
         <div class="section-head">
-          <div class="section-tag">Selected Work</div>
-          <h2>Key Projects &amp; Systems</h2>
+          <div class="section-tag">Projects</div>
+          <h2>Enterprise &amp; Personal Projects</h2>
         </div>
-        <div class="projects-grid">
+
+        <h3 style="color: var(--teal); font-size: 1.05rem; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 16px;">Enterprise Projects (Amdocs · AT&amp;T)</h3>
+        <div class="projects-grid" style="margin-bottom: 40px;">
           <article class="card project-card">
             <div>
-              <span class="project-badge">GenAI · MCP</span>
+              <span class="project-badge">Enterprise · GenAI &amp; MCP</span>
               <h3>Enterprise MCP &amp; GenAI Automation Toolkit</h3>
               <p>
-                Internal automation suite connecting iTrack story ops, DaaV workbook automation,
-                Git conflict checks, security workflow support, and reporting — governed by scoped
-                permissions and human approval guardrails.
+                Internal automation suite connecting engineering and operations workflows with
+                explicit safety and review controls.
               </p>
+              <ul class="role-list">
+                <li>Integrates iTrack story operations, DaaV workbook automation, Git conflict checks, security workflow support, and engineering reporting.</li>
+                <li>Enforces scoped tool permissions, input validation, and human-in-the-loop approval before external actions.</li>
+              </ul>
             </div>
             <div class="chips">
               <span class="chip">MCP</span>
@@ -269,56 +274,15 @@
 
           <article class="card project-card">
             <div>
-              <span class="project-badge">Applied AI · Java</span>
-              <h3>Spring AI &amp; RAG Prototypes</h3>
-              <p>
-                Internal retrieval-augmented generation prototypes built with Spring AI, combining
-                document grounding, embeddings, and vector-backed retrieval for engineering knowledge access.
-              </p>
-            </div>
-            <div class="chips">
-              <span class="chip">Spring AI</span>
-              <span class="chip">RAG</span>
-              <span class="chip">Vector Retrieval</span>
-            </div>
-          </article>
-
-          <article class="card project-card">
-            <div>
-              <span class="project-badge">Personal · Full-stack platform</span>
-              <h3>MyShopzy: Delivery Platform</h3>
-              <p>
-                Full-stack delivery platform for food, grocery, meat, and parcel orders, with three
-                mobile apps and an admin console on one TypeScript API.
-              </p>
-              <ul class="role-list">
-                <li>TypeScript/Fastify API on PostgreSQL, hosted on Railway, serving Expo (React Native) customer, vendor, and rider apps plus a React admin console.</li>
-                <li>Server-side price calculation and idempotent order creation. Grocery stock is decremented atomically and restored on cancellation, including simultaneous last-item purchases.</li>
-                <li>Nearest-rider dispatch in offer batches with atomic first-accept assignment, delivery OTP, and cash-on-delivery limits.</li>
-                <li>OTP sign-in with hashed codes, bearer sessions, role checks, and rate limits. Razorpay test-mode payments and refunds.</li>
-                <li>Encrypted bank data and backups with a scripted restore drill, plus a category P&amp;L report.</li>
-              </ul>
-              <p>
-                Pre-launch: core flows are built and tested. Live route distances and push notifications are still in progress.
-              </p>
-            </div>
-            <div class="chips">
-              <span class="chip">TypeScript</span>
-              <span class="chip">Fastify</span>
-              <span class="chip">PostgreSQL</span>
-              <span class="chip">Payments</span>
-              <a class="chip" href="https://github.com/Ch-sandhya07/myshopzy" target="_blank" rel="noopener">GitHub</a>
-            </div>
-          </article>
-
-          <article class="card project-card">
-            <div>
-              <span class="project-badge">Telecom · Event-Driven</span>
+              <span class="project-badge">Enterprise · Telecom &amp; Kafka</span>
               <h3>NSM — National SIM Manager</h3>
               <p>
-                Mission-critical SIM lifecycle platform handling SIM order capture, vendor profile loading,
-                bootstrap processing, Kafka enrichment, serial validation, and reuse rules across pSIM and eSIM.
+                Mission-critical SIM lifecycle platform supporting pSIM and eSIM operations at scale.
               </p>
+              <ul class="role-list">
+                <li>Covers SIM order capture, vendor profile loading, bootstrap batch processing, serial validation, and reuse rules.</li>
+                <li>Implements Kafka consume-enrich-publish pipelines with Oracle validation, failed-message retry, and operational alerting.</li>
+              </ul>
             </div>
             <div class="chips">
               <span class="chip">Java 17</span>
@@ -330,17 +294,71 @@
 
           <article class="card project-card">
             <div>
-              <span class="project-badge">Telecom · Provisioning</span>
+              <span class="project-badge">Enterprise · Wireline Provisioning</span>
               <h3>SWC — Switch Control Provisioning</h3>
               <p>
-                Wireline provisioning ecosystem spanning XML billing-gateway ingestion, bulk queue
-                orchestration, operator actions, transaction history, and migration synchronization.
+                Wireline provisioning ecosystem spanning billing-gateway ingestion and bulk orchestration.
               </p>
+              <ul class="role-list">
+                <li>Handles XML-driven provisioning, BillSysSWC gateway ingestion, BulkSWC queue orchestration, and SWC Online operator actions.</li>
+                <li>Supports routing/replay, transaction history, cross-system Kafka synchronization, and SQL query optimization.</li>
+              </ul>
             </div>
             <div class="chips">
               <span class="chip">Spring Boot</span>
               <span class="chip">XML Gateway</span>
               <span class="chip">Oracle Queues</span>
+            </div>
+          </article>
+        </div>
+
+        <h3 style="color: var(--violet); font-size: 1.05rem; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 16px;">Personal Projects</h3>
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div>
+              <span class="project-badge">Personal · Full-stack Platform</span>
+              <h3>MyShopzy — Delivery Platform</h3>
+              <p>
+                Full-stack delivery platform for food, grocery, meat, and parcel orders, with three
+                mobile apps and an admin console on one TypeScript API.
+              </p>
+              <ul class="role-list">
+                <li>TypeScript/Fastify API on PostgreSQL, hosted on Railway, serving Expo (React Native) customer, vendor, and rider apps plus a React admin console.</li>
+                <li>Server-side price calculation and idempotent order creation with atomic grocery stock updates and cancellation restoration.</li>
+                <li>Nearest-rider dispatch in offer batches with atomic first-accept assignment, delivery OTP, and cash-on-delivery limits.</li>
+                <li>Hashed OTP sign-in, bearer sessions, role checks, rate limits, Razorpay test-mode payments/refunds, encrypted backups, and category P&amp;L reporting.</li>
+              </ul>
+              <p>
+                Pre-launch: core flows are built and tested; live route distances and push notifications are in progress.
+              </p>
+            </div>
+            <div class="chips">
+              <span class="chip">TypeScript</span>
+              <span class="chip">Fastify</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">Expo / React</span>
+              <a class="chip" href="https://github.com/Ch-sandhya07/myshopzy" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div>
+              <span class="project-badge">Personal · Applied AI &amp; Java</span>
+              <h3>Spring AI &amp; RAG Prototypes</h3>
+              <p>
+                Retrieval-augmented generation prototypes built with Spring AI for accurate,
+                reviewable engineering knowledge access.
+              </p>
+              <ul class="role-list">
+                <li>Combines document ingestion, chunking, embeddings, and vector-backed retrieval using Spring AI.</li>
+                <li>Focuses on grounded responses and human-reviewable citations for technical documentation workflows.</li>
+              </ul>
+            </div>
+            <div class="chips">
+              <span class="chip">Spring AI</span>
+              <span class="chip">RAG</span>
+              <span class="chip">Embeddings</span>
+              <span class="chip">Vector Retrieval</span>
             </div>
           </article>
         </div>
